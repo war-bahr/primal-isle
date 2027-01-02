@@ -1,9 +1,9 @@
 /* Primal Isle offline shell. Bump CACHE when shipping a new build. */
-const CACHE = 'primal-isle-v1-7-1';
+const CACHE = 'primal-isle-v1-8-0';
 const ASSETS = [
   "./",
-  "./assets/index-2KkJ7HRc.js",
-  "./assets/index-DRxcqwHp.css",
+  "./assets/index-DC53jSJg.css",
+  "./assets/index-DlkLom7A.js",
   "./favicon.svg",
   "./index.html",
   "./manifest.webmanifest"
